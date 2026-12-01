@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Cislunar propellant depot orbits: screening code and data"
+authors:
+  - family-names: Sarin
+    given-names: Taj
+    affiliation: Tempus Innovation Corp.
+license: MIT
+doi: "10.5281/zenodo.24718318"
+repository-code: "https://github.com/AstroTaj91/cislunar-depot-orbits"
+date-released: 2026-12-01
+keywords:
+  - cislunar space
+  - propellant depot
+  - periodic orbits
+  - CR3BP
+  - NRHO
+  - station-keeping

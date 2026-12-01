@@ -1,0 +1,5 @@
+__pycache__/
+pipeline/data/
+pipeline/catalog.parquet
+pipeline/heat.parquet
+*.pyc

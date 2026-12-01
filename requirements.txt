@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.13
+numba>=0.60
+pandas>=2.2
+pyarrow>=15
+matplotlib>=3.8
+jplephem>=2.21
+de421>=2008.1
