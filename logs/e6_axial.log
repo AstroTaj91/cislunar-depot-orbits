@@ -1,0 +1,11 @@
+   feasible=True: gap 3.94e-05 km, dv 238.740 m/s
+   it 0: step 1, dv 96.2009 m/s, rel gain 8.36e-01
+   it 1: step 0.25, dv 92.7798 m/s, rel gain 5.42e-02
+   it 2: step 0.5, dv 49.9807 m/s, rel gain 6.65e-01
+   it 3: step 0.25, dv 39.9835 m/s, rel gain 3.29e-01
+   it 4: step 1, dv 34.8304 m/s, rel gain 2.09e-01
+   it 5: step 1, dv 7.7561 m/s, rel gain 8.95e-01
+   it 6: step 0.5, dv 7.8561 m/s, rel gain 1.50e-03
+   it 7: step 0.0625, dv 7.8658 m/s, rel gain 8.43e-05
+   it 8: step 0.0312, dv 7.8705 m/s, rel gain 8.97e-06
+RESULT 18533 axial_L4 6838 6 revs 58 d mu 0.001: dv 7.8705 m/s = 49.57 m/s/yr; burns [0.188, 0.593, 1.061, 2.183, 2.505, 1.341]; deviation median 1939 max 24418 km; perilune 13..1981 km; gap 1.1e-04 km; 16s

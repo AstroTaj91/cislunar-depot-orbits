@@ -1,0 +1,3 @@
+RESULT 64788 halo_L2_S 630 9 revs 59 d mu 0.01: dv 0.8047 m/s = 4.99 m/s/yr; burns [0.058, 0.057, 0.162, 0.093, 0.055, 0.092, 0.12, 0.101, 0.066]; deviation median 371 max 3838 km; perilune 1536..1741 km; gap 9.1e-05 km; 25s
+RESULT 64788 halo_L2_S 630 9 revs 59 d mu 0.1: dv 5.2368 m/s = 32.45 m/s/yr; burns [0.291, 0.489, 1.451, 0.656, 0.311, 0.537, 0.758, 0.543, 0.202]; deviation median 350 max 3715 km; perilune 1497..1713 km; gap 1.2e-04 km; 16s
+RESULT 64788 halo_L2_S 630 9 revs 59 d mu 1.0: dv 25.1838 m/s = 155.91 m/s/yr; burns [1.437, 3.148, 7.137, 3.023, 1.136, 1.583, 3.956, 3.424, 0.34]; deviation median 232 max 3522 km; perilune 1369..1689 km; gap 1.1e-04 km; 17s

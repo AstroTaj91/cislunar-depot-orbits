@@ -1,0 +1,6 @@
+64788 halo_L2_S 630: 21 revs, 252 segments, 138 days
+  5 revs: converged=True, gap 5.8e-05 km, 4.7e-05 m/s
+  10 revs: converged=True, gap 1.0e-04 km, 9.1e-05 m/s
+  14 revs: converged=False, gap 2.8e-04 km, 2.3e-04 m/s
+converged=False in 59s | patch-point deviation from CR3BP shape: median 589 km, max 4085 km
+perilune altitude per rev: min 1497 km, median 1578 km, max 1803 km (CR3BP 1485 km)

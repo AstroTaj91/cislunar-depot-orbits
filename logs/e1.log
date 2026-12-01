@@ -1,0 +1,19 @@
+64788 halo_L2_S 630: 56 revs, 896 segments, 367 days
+  4 revs: converged=True, gap 4.6e-08 km
+  8 revs: converged=False, gap 7.3e-06 km
+converged=False in 7s | patch-point deviation from CR3BP shape: median 645 km, max 4764 km
+perilune altitude per rev: min 1494 km, median 1540 km, max 1699 km (CR3BP 1485 km)
+18533 axial_L4 6838: 38 revs, 608 segments, 370 days
+  4 revs: converged=True, gap 3.2e-07 km
+  8 revs: converged=False, gap 4.8e+02 km
+converged=False in 6s | patch-point deviation from CR3BP shape: median 1916 km, max 34387 km
+perilune altitude per rev: min 598 km, median 1533 km, max 2172 km (CR3BP 1462 km)
+18583 axial_L4 6888: 38 revs, 608 segments, 366 days
+  4 revs: converged=True, gap 2.5e-07 km
+  8 revs: converged=False, gap 5.6e+02 km
+converged=False in 6s | patch-point deviation from CR3BP shape: median 1554 km, max 23791 km
+perilune altitude per rev: min 337 km, median 1104 km, max 1681 km (CR3BP 965 km)
+18658 axial_L4 6963: 39 revs, 624 segments, 370 days
+  4 revs: converged=False, gap 1.1e+01 km
+converged=False in 17s | patch-point deviation from CR3BP shape: median 1404 km, max 12705 km
+perilune altitude per rev: min 32 km, median 396 km, max 933 km (CR3BP 347 km)
